@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+
+
+#root{
+  width: 100%;
+  height: 100vg;
+  overflow: hidden;
+
+}
+
+@font-face {
+  font-family: 'SegoeUI';
+  src: url('/fonts/SegoeUI.ttf') format('truetype');
+}
+
+:root {
+  --primary: #e9c976;
+  --secundary:#e8c46830;
+  --primary-color: #000000;
+  --font-family: 'SegoeUI', sans-serif;
+  
+}
+.font-main {
+  font-family: var(--font-main) !important;
+}
+
+.bg-main {
+  background-image: var(--img-bg-main);
+  background-size: cover;
+  background-position: center;
+}
+
+.text-primary {
+  color: var(--primary) !important;
+}
+
+
+.text-app-primary {
+  color: var(--primary) !important;
+}
+
+.bg-app-primary {
+  background-color: var(--primary) !important;
+}
+
+
+body{
+  font-family: var(--font-family) !important;
+  background-color: white;
+}
+
+ul.p-carousel-indicators.p-reset{
+  display: none!important;
+}
+
+
+
+button.p-carousel-prev.p-link {
+    position: absolute!important;
+    left: 10px!important;
+    top: 50%!important;
+    transform: translateY(-50%)!important;
+    color: white;
+    font-size: 2rem!important;
+    padding: 0;
+    width: 50px!important;
+    height: 50px!important;
+    z-index: 9;
+    border-radius: 50%;
+    backdrop-filter: blur(10px)!important;
+    background-color: rgb(229 226 220 / 41%) !important;
+    cursor: pointer;
+
+}
+
+button.p-carousel-next.p-link {
+    position: absolute!important;
+    right: 10px!important;
+    top: 50%!important;
+    transform: translateY(-50%)!important;
+    color: white;
+    font-size: 2rem!important;
+    padding: 0;
+    width: 50px!important;
+    height: 50px!important;
+    z-index: 9;
+    border-radius: 50%;
+    backdrop-filter: blur(10px)!important;
+    background-color: rgb(229 226 220 / 41%) !important;
+    cursor: pointer;
+
+}
+
+.p-icon {
+    width: 2rem!important;
+    height: 2rem!important;
+}
+
+.p-card-content{
+  padding: 0 !important;
+}
